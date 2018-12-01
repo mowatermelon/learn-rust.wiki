@@ -15,6 +15,7 @@
 - https://doc.rust-lang.org/nightly/src/core/array.rs.html
 - https://www.youtube.com/watch?v=U1EFgCNLDB8 Rust教程
 - https://docs.rs/releases 获取当前最新发布在cargo中的包
+- https://dtolnay.github.io/rust-quiz/ rust的在线基础算法问题
 
 # gitbook
 
